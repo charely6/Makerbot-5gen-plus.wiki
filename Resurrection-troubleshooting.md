@@ -1,6 +1,6 @@
 # Troubleshooting
 
-Error 57
+## Error 57
 
 This error happens when the hotend temp drops more than 20 degrees below the target temp. This can be caused by not having the fan duct on the smart extruder or it's  loose. If you are using mbotmake and another slicer this can also be caused by having the fan speed above 50% because it's calibrated for the fan to not go higher than that. 
 
