@@ -51,7 +51,7 @@ Drag a stl file into Makerbot Print or use the file dialog to open one. I recomm
 
 In the print settings you will want to use the default settings, but make sure that raft is turned on. If you want to preview the print there is an icon in the top right that kind of looks like a globe that will cause it to slice it and go to the preview. Their preview mode isn't great.
 
-Note using the dialog in the bottom right you can start the print. It will make a purge line down one side and then start on the raft. 
+Now using the dialog in the bottom right you can start the print. It will make a purge line down one side and then start on the raft. 
 
 If you use a different 3d printer when it prints the raft it will look like it's over extruder. This is actually makerbot's "lazy hack" so the printer doesn't have to be leveled really well (more correctly trammed but I'll get into that on another page).
 
