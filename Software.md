@@ -1,0 +1,32 @@
+# Software 
+
+## Makerbot Print Legacy 
+The easiest way I have found to control my makerbot replicator mini+ is via the makerbot print (4.3) the newest version that still supports these printers.
+You can even slice and do everything with it but it's not very good and uses weird terminology, but I recommend using it for some basic test prints to confirm the printer works at all before getting complicated
+
+When I first got it running I was getting an error when I tried to change the actual print settings including changing the extruder version. I found someone who  figured out the .js to edit to bypass the check that was causing the error, I'll update here later with that fix when I refind it. 
+
+This software runs on either windows or Mac  I would love for it to run on Linux so I could use a lower powered smaller system to live attached to the printer if you have any ideas let me know. 
+
+[https://support.makerbot.com/s/article/MakerBot-Print-4-3-Legacy](https://support.makerbot.com/s/article/MakerBot-Print-4-3-Legacy)
+
+## mbotmake 
+The converter I found and have contributed to is called mbotmake and is a python script that parses the gcode creating the jsonpath file and wrapping in the makerbot file which is basically a renamed zip file
+
+The version linked is my fork that's currently setup for the mini+ using a smart extruder (non-plus) I think in it's current state it will "work" if the printer has a smart extruder+ installed it will just throw a warning you have to accept.  
+
+[https://github.com/charely6/mbotmake](https://github.com/charely6/mbotmake)
+
+## Orcaslicer 
+
+I'm currently using Orcaslicer for my slicer, my profile is included in the mbotmake repo
+
+If you need to make your own profile mbotmake needs it to use absolute extrusion to parse correctly and the 0,0 point is in the middle of the bed (at least on the mini could be different on a bigger one, if you know please let me know in the discussion pages so I can update that here) 
+
+[https://github.com/SoftFever/OrcaSlicer](https://github.com/SoftFever/OrcaSlicer)
+
+## Cura
+
+Mbotmake was originally designed for use with Cura slicer. I doubt anything I've changed would stop it from working but I haven't tested that yet, I'll update here when I do.
+
+[https://ultimaker.com/software/ultimaker-cura/#downloads](https://ultimaker.com/software/ultimaker-cura/#downloads)
