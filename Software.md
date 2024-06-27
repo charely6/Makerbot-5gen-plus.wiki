@@ -67,7 +67,7 @@ This software runs on either windows or Mac  I would love for it to run on Linux
 ## mbotmake 
 The converter I found and have contributed to is called mbotmake and is a python script that parses the gcode creating the jsonpath file and wrapping in the makerbot file which is basically a renamed zip file
 
-The version linked is my fork that's currently setup for the mini+ using a smart extruder (non-plus) I think in it's current state it will "work" if the printer has a smart extruder+ installed it will just throw a warning you have to accept.  
+The version linked is my fork that currently defaults to a replicator 5th gen with a smart extruder (non-plus) I have added support using parameters to control what system and what extruder you are using as well as support to use it as a post processing script for orca slicer or prusa (only tested on orca)
 
 [https://github.com/charely6/mbotmake](https://github.com/charely6/mbotmake)
 
