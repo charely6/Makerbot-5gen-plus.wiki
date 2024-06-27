@@ -4,7 +4,61 @@
 The easiest way I have found to control my makerbot replicator mini+ is via the makerbot print (4.3) the newest version that still supports these printers.
 You can even slice and do everything with it but it's not very good and uses weird terminology, but I recommend using it for some basic test prints to confirm the printer works at all before getting complicated
 
-When I first got it running I was getting an error when I tried to change the actual print settings including changing the extruder version. I found someone who  figured out the .js to edit to bypass the check that was causing the error, I'll update here later with that fix when I refind it. 
+If you don't want to login to use Makerbot Print after you start it go here      
+`C:/Users/[username]/AppData/Roaming/Makerbot/MakerbotPrint`
+and edit 
+`user_config.json`
+to look something like this
+
+
+```{
+  "converterConfig": {
+    "no_structure_formats": [
+      "stl",
+      "wrl",
+      "obj"
+    ],
+    "no_stl_formats": [         
+      "stl"
+    ],
+    "extension_units": {},
+    "supported_representations": [
+      "stl",
+      "wrl"
+    ]
+  },
+  "myPrinters": [],
+  "lastSelectedPrinter": "",
+  "isIntegratedCard": true,
+  "appWinState": {
+    "width": 1200,
+    "height": 800,
+    "maximized": false
+  },
+  "makerbot": {
+    "requireLogin": false
+  }
+} 
+```
+
+
+The big thing is adding 
+`,
+  "makerbot": {
+    "requireLogin": false
+  }`
+to the end of the file.
+
+When I first got it running I was getting an error when I tried to change the actual print settings including changing the extruder version. 
+I found a fix online:     
+Go to        
+`C:\Program Files\MakerBot\MakerBotPrint\resources\app.asar.unpacked\node_modules\MB-support-plugin\lib`           
+edit makerbot.js in something like notepad++ administrator mode  
+Search for and remove all instances of    
+
+` && botTypeIsBirdwing(args.printerType)`
+
+Then restart the program.
 
 This software runs on either windows or Mac  I would love for it to run on Linux so I could use a lower powered smaller system to live attached to the printer if you have any ideas let me know. 
 
